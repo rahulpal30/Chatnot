@@ -1,0 +1,22 @@
+Wattmonk Company Information — Internal Overview
+
+Company Overview
+Wattmonk is a solar design and engineering services company specializing in residential and commercial solar projects. We provide designs compliant with NEC and AHJ (Authority Having Jurisdiction) standards.
+
+Working Hours
+Our regular working hours are from 9:00 AM to 6:00 PM IST, Monday through Friday. The office remains closed on national holidays.
+
+Employee Policy
+All employees must log their daily work and project updates in the internal Wattmonk CRM before the end of their shift.
+
+Services Offered
+1. Residential Solar Design — Roof layouts, electrical designs, and permit drawings.
+2. Commercial Solar Engineering — Structural analysis, string design, and detailed circuit diagrams.
+3. Post-Installation Verification — Compliance check with NEC and safety standards.
+
+Code Compliance
+All solar designs are verified to align with the National Electrical Code (NEC) and local jurisdictional requirements.
+
+Contact Information
+Email: support@wattmonk.com
+Website: www.wattmonk.com

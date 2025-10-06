@@ -1,0 +1,22 @@
+National Electrical Code (NEC) Guidelines — Sample Excerpts
+
+Section 210.8 – Ground-Fault Circuit Interrupter (GFCI)
+All 125-volt, single-phase, 15- and 20-ampere receptacles installed in bathrooms, garages, and outdoors must have GFCI protection.
+
+Section 220.12 – Lighting Load Calculations
+For general lighting, dwelling units should have a minimum of 3 volt-amperes per square foot.
+
+Section 230.70 – Service Disconnects
+The service disconnecting means shall be installed at a readily accessible location either outside of a building or structure, or inside nearest the point of entrance of the service conductors.
+
+Section 240.4 – Overcurrent Protection
+Conductors shall be protected against overcurrent in accordance with their ampacities as specified in Table 310.16.
+
+Section 310.15 – Ampacity Adjustment
+Where more than three current-carrying conductors are installed together in a raceway, the allowable ampacity must be adjusted according to correction factors in Table 310.15(B)(3)(a).
+
+Section 410.16 – Luminaires in Clothes Closets
+Surface-mounted incandescent or LED luminaires must have a minimum clearance of 12 inches from the nearest point of storage space.
+
+Section 500.8 – Equipment in Hazardous Locations
+Electrical equipment installed in hazardous (classified) locations shall be approved for the specific class and division of the environment.
